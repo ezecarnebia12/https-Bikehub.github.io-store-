@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carrito de Compras - BikeHub</title>
+<link rel="stylesheet" href="CSS/Style.css">
+<link rel="icon" type="image/jpeg" href="img/logo.jpeg">
+<style>
+    .carrito-container {
+        max-width: 1000px;
+        margin: 30px auto;
+        padding: 20px;
+    }
+    
+    .carrito-items {
+        background: #f9f9f9;
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+    
+    .item-carrito {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        border-bottom: 1px solid #ddd;
+        background: white;
+        margin-bottom: 10px;
+        border-radius: 5px;
+    }
+    
+    .item-carrito:last-child {
+        border-bottom: none;
+    }
+    
+    .item-detalles {
+        flex-grow: 1;
+    }
+    
+    .item-nombre {
+        font-weight: bold;
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+    
+    .item-precio {
+        color: #e74c3c;
+        font-weight: bold;
+        font-size: 18px;
+    }
+    
+    .item-cantidad {
+        margin: 0 15px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    
+    .item-cantidad input {
+        width: 50px;
+        padding: 5px;
+        text-align: center;
+        border: 1px solid #ddd;
+        border-radius: 3px;
+    }
+    
+    .item-total {
+        font-weight: bold;
+        min-width: 100px;
+        text-align: right;
+        color: #27ae60;
+        font-size: 16px;
+    }
+    
+    .btn-eliminar {
+        background: #e74c3c;
+        color: white;
+        border: none;
+        padding: 8px 15px;
+        border-radius: 3px;
+        cursor: pointer;
+        margin-left: 15px;
+        transition: background 0.3s;
+    }
+    
+    .btn-eliminar:hover {
+        background: #c0392b;
+    }
+    
+    .carrito-vacio {
+        text-align: center;
+        padding: 40px;
+        font-size: 18px;
+        color: #7f8c8d;
+    }
+    
+    .carrito-resumen {
+        background: #f9f9f9;
+        border-radius: 8px;
+        padding: 20px;
+        max-width: 400px;
+        margin-left: auto;
+        margin-bottom: 20px;
+    }
+    
+    .resumen-fila {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px 0;
+        border-bottom: 1px solid #ddd;
+    }
+    
+    .resumen-fila.total {
+        font-weight: bold;
+        font-size: 18px;
+        color: #27ae60;
+        border-bottom: none;
+        padding-top: 15px;
+    }
+    
+    .botones-accion {
+        display: flex;
+        gap: 10px;
+        justify-content: flex-end;
+    }
+    
+    .boton-comprar {
+        background: #27ae60;
+        color: white;
+        padding: 12px 30px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: bold;
+        transition: background 0.3s;
+    }
+    
+    .boton-comprar:hover {
+        background: #229954;
+    }
+    
+    .boton-continuar {
+        background: #3498db;
+        color: white;
+        padding: 12px 30px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: bold;
+        text-decoration: none;
+        transition: background 0.3s;
+        display: inline-block;
+    }
+    
+    .boton-continuar:hover {
+        background: #2980b9;
+    }
+</style>
+</head>
+<body>
+<header>
+    <div class="header-inner">
+        <div class="logo">
+            <a href="index.html"> <img src="img/logo.jpeg" alt="BikeHub Logo"> </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="Catálogo.html">Catálogo</a></li>
+                <li><a href="Destacados.html">Destacados</a></li>
+                <li><a href="Accesorios.html">Accesorios</a></li>
+                <li><a href="Repuestos.html">Repuestos</a></li>
+                <li><a href="Contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="carrito-container">
+    <h1>🛒 Carrito de Compras</h1>
+    
+    <div id="carritoItems" class="carrito-items">
+        <div class="carrito-vacio">
+            Tu carrito está vacío. <a href="Catálogo.html" class="boton-continuar">Continuar comprando</a>
+        </div>
+    </div>
+    
+    <div id="carritoResumen" style="display: none;">
+        <div class="carrito-resumen">
+            <div class="resumen-fila">
+                <span>Subtotal:</span>
+                <span id="subtotal">$0.00</span>
+            </div>
+            <div class="resumen-fila">
+                <span>IVA (22%):</span>
+                <span id="iva">$0.00</span>
+            </div>
+            <div class="resumen-fila total">
+                <span>Total:</span>
+                <span id="total">$0.00</span>
+            </div>
+        </div>
+        
+        <div class="botones-accion">
+            <a href="Catálogo.html" class="boton-continuar">Continuar comprando</a>
+            <button class="boton-comprar" onclick="procesarCompra()">Comprar Ahora</button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 BikeHub S.A.S</p>
+    <p>Contáctanos por WhatsApp:</p>
+    <p><strong>Opción 1:</strong> +598 98 741 079 | <strong>Opción 2:</strong> +598 98 959 925</p>
+    <a href="https://wa.me/+59898741079"> <img src="img/whatsapp.jpg" alt="WhatsApp Icon" style="width: 30px; height: 30px; vertical-align: middle;"></a> 
+    <a href="https://wa.me/+59898959925"> <img src="img/whatsapp.jpg" alt="WhatsApp Icon" style="width: 30px; height: 30px; vertical-align: middle;"></a> 
+    <a href="mailto:ezecarnebia1@gmail.com"> <img src="img/correo.webp" alt="Email Icon" style="width: 30px; height: 30px; vertical-align: middle;"></a>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+    // Cargar y mostrar el carrito al abrir la página
+    document.addEventListener('DOMContentLoaded', function() {
+        mostrarCarrito();
+    });
+    
+    function mostrarCarrito() {
+        let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+        let carritoItemsDiv = document.getElementById('carritoItems');
+        let carritoResumen = document.getElementById('carritoResumen');
+        
+        if (carrito.length === 0) {
+            carritoItemsDiv.innerHTML = '<div class="carrito-vacio">Tu carrito está vacío. <a href="Catálogo.html" class="boton-continuar">Continuar comprando</a></div>';
+            carritoResumen.style.display = 'none';
+            return;
+        }
+        
+        let html = '';
+        let subtotal = 0;
+        
+        carrito.forEach((item, index) => {
+            let total = item.precio * item.cantidad;
+            subtotal += total;
+            html += `
+                <div class="item-carrito">
+                    <div class="item-detalles">
+                        <div class="item-nombre">${item.nombre}</div>
+                        <div class="item-precio">$${item.precio.toFixed(2)}</div>
+                    </div>
+                    <div class="item-cantidad">
+                        <button onclick="cambiarCantidad(${index}, -1)">-</button>
+                        <input type="number" value="${item.cantidad}" onchange="cambiarCantidad(${index}, this.value - ${item.cantidad})">
+                        <button onclick="cambiarCantidad(${index}, 1)">+</button>
+                    </div>
+                    <div class="item-total">$${total.toFixed(2)}</div>
+                    <button class="btn-eliminar" onclick="eliminarDelCarrito(${index})">Eliminar</button>
+                </div>
+            `;
+        });
+        
+        carritoItemsDiv.innerHTML = html;
+        
+        // Calcular IVA y total
+        let iva = subtotal * 0.22;
+        let total = subtotal + iva;
+        
+        document.getElementById('subtotal').textContent = '$' + subtotal.toFixed(2);
+        document.getElementById('iva').textContent = '$' + iva.toFixed(2);
+        document.getElementById('total').textContent = '$' + total.toFixed(2);
+        
+        carritoResumen.style.display = 'block';
+    }
+    
+    function cambiarCantidad(index, cantidad) {
+        let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+        let nuevaCantidad = parseInt(carrito[index].cantidad) + parseInt(cantidad);
+        
+        if (nuevaCantidad > 0) {
+            carrito[index].cantidad = nuevaCantidad;
+            localStorage.setItem('carrito', JSON.stringify(carrito));
+            mostrarCarrito();
+        }
+    }
+    
+    function eliminarDelCarrito(index) {
+        let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+        carrito.splice(index, 1);
+        localStorage.setItem('carrito', JSON.stringify(carrito));
+        mostrarCarrito();
+    }
+    
+    function procesarCompra() {
+        let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+        if (carrito.length === 0) {
+            alert('Tu carrito está vacío');
+            return;
+        }
+        
+        // Crear mensaje para WhatsApp
+        let mensaje = 'Hola, quiero comprar los siguientes productos:%0A%0A';
+        let total = 0;
+        
+        carrito.forEach(item => {
+            let itemTotal = item.precio * item.cantidad;
+            total += itemTotal;
+            mensaje += `- ${item.nombre} x${item.cantidad}: $${itemTotal.toFixed(2)}%0A`;
+        });
+        
+        let iva = total * 0.22;
+        let totalFinal = total + iva;
+        
+        mensaje += `%0ASubtotal: $${total.toFixed(2)}%0AIVA: $${iva.toFixed(2)}%0ATotal: $${totalFinal.toFixed(2)}`;
+        
+        // Redirigir a WhatsApp
+        window.open(`https://wa.me/+59898741079?text=${mensaje}`, '_blank');
+    }
+</script>
+</body>
+</html>

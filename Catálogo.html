@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catálogo - BikeHub</title>
+<link rel="stylesheet" href="CSS/Style.css">
+    <link rel="icon" type="image/jpeg" href="img/logo.jpeg">
+
+</head>
+<body>
+<header>
+    <div class="header-inner">
+        <div class="logo">
+            <a href="index.html"> <img src="img/logo.jpeg" alt="BikeHub Logo"> </a>
+        </div>
+                <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="Catálogo.html">Catálogo</a></li>
+                <li><a href="Destacados.html">Destacados</a></li>
+                <li><a href="Accesorios.html">Accesorios</a></li>
+                <li><a href="Repuestos.html">Repuestos</a></li>
+                <li><a href="Contacto.html">Contacto</a></li>
+                <li><a href="Carrito.html" style="color: #e74c3c; font-weight: bold;">🛒 Carrito</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="pagina" style="background: linear-gradient(135deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.8) 100%), url('img/Fondo.jpeg') center/cover; background-attachment: fixed;">
+<h1>Catálogo de bicicletas</h1>
+<div class="grid-productos">
+    <!-- MOUNTAIN BIKE -->
+    <div class="card">
+        <img src="img/mtb doble suspension.jpeg" alt="MTB Doble Suspensión" />
+        <h3>MTB Doble Suspensión</h3>
+        <p>Rodado 29 - Cuadro de aluminio - 12 velocidades.</p>
+        <a href="Mtb.html" class="boton">Detalles</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('MTB Doble Suspensión', 450)">Agregar</a>
+    </div>
+    <div class="card">
+        <img src="img/enduro linx trail.jpeg" alt="MTB Enduro" />
+        <h3>MTB Enduro</h3>
+        <p>Frenos a disco hidráulicos - Suspensión RockShox 160 mm - Rodado 29.</p>
+        <a href="Mtb.html" class="boton">Detalles</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('MTB Enduro', 550)">Agregar</a>
+    </div>
+    <div class="card">
+        <img src="img/Mtb Peak.jpeg" alt="MTB Peak Pro" />
+        <h3>MTB Peak Pro</h3>
+        <p>Modelo de alto rendimiento para competencia y terrenos extremos.</p>
+        <a href="Mtb.html" class="boton">Detalles</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('MTB Peak Pro', 650)">Agregar</a>
+    </div>
+    <div class="card">
+        <img src="img/Mtb Xc.jpeg" alt="MTB XC" />
+        <h3>MTB XC Cross Country</h3>
+        <p>Ligera y rápida, diseñada para recorridos largos en montaña.</p>
+        <a href="Mtb.html" class="boton">Detalles</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('MTB XC Cross Country', 580)">Agregar</a>
+    </div>
+    
+    <!-- BICICLETAS RUTA -->
+    <div class="card">
+        <img src="img/ruta aereo.jpeg" alt="Ruta Clásica" />
+        <h3>Ruta Clásica</h3>
+        <p>Ruedas 700c - Cuadro de aluminio - Horquilla de carbono - 24 velocidades.</p>
+        <a href="Ruta.html" class="boton">Detalles</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('Ruta Clásica', 480)">Agregar</a>
+    </div>
+    <div class="card">
+        <img src="img/Ruta endurance.jpeg" alt="Ruta Endurance" />
+        <h3>Ruta Endurance</h3>
+        <p>Frenos a disco hidráulicos - Cuadro ligero para largas distancias.</p>
+        <a href="Ruta.html" class="boton">Detalles</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('Ruta Endurance', 620)">Agregar</a>
+    </div>
+    <div class="card">
+        <img src="img/Ruta escalada.jpeg" alt="Ruta Escalada" />
+        <h3>Ruta Escalada</h3>
+        <p>Especial para subidas empinadas con excelente relación peso-potencia.</p>
+        <a href="Ruta.html" class="boton">Detalles</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('Ruta Escalada', 600)">Agregar</a>
+    </div>
+    <div class="card">
+        <img src="img/ruta gravel (2).jpeg" alt="Ruta Gravel" />
+        <h3>Ruta Gravel</h3>
+        <p>Versátil para grava y asfalto, perfecta para aventuras mixtas.</p>
+        <a href="Ruta.html" class="boton">Detalles</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('Ruta Gravel', 520)">Agregar</a>
+    </div>
+    
+    <!-- BICICLETAS URBANAS -->
+    <div class="card">
+        <img src="img/Urbana city1.jpeg" alt="Urbana Classic" />
+        <h3>Urbana Classic</h3>
+        <p>Rodado 28 - Cuadro de aluminio - 21 velocidades.</p>
+        <a href="Urbana.html" class="boton">Detalles</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('Urbana Classic', 350)">Agregar</a>
+    </div>
+    <div class="card">
+        <img src="img/Plegable fold 20.jpeg" alt="City Pro" />
+        <h3>City Pro Plegable</h3>
+        <p>Frenos a disco y diseño cómodo - Plegable para fácil transporte.</p>
+        <a href="Urbana.html" class="boton">Detalles</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('City Pro Plegable', 400)">Agregar</a>
+    </div>
+    
+    <!-- BICICLETAS INFANTILES -->
+    <div class="card">
+        <img src="img/junior.jpeg" alt="Junior" />
+        <h3>Infantil Junior</h3>
+        <p>Rodado 20 - Cuadro de acero - 7 velocidades - Talla 7/10 años.</p>
+        <a href="Infantiles.html" class="boton">Detalles</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('Infantil Junior', 180)">Agregar</a>
+    </div>
+    <div class="card">
+        <img src="img/infantil.jpeg" alt="Infantil Small" />
+        <h3>Infantil Small</h3>
+        <p>Cuadro de acero - 1 velocidad - Talla 4/7 años.</p>
+        <a href="Infantiles.html" class="boton">Detalles</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('Infantil Small', 120)">Agregar</a>
+    </div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 BikeHub S.A.S</p> 
+<p>Contáctanos por WhatsApp:</p>
+<p><strong>Opción 1:</strong> +598 98 741 079 | <strong>Opción 2:</strong> +598 98 959 925</p>
+<a href="https://wa.me/+59898741079"> <img src="img/whatsapp.jpg" alt="WhatsApp Icon" style="width: 30px; height: 30px; vertical-align: middle;"></a> 
+<a href="https://wa.me/+59898959925"> <img src="img/whatsapp.jpg" alt="WhatsApp Icon" style="width: 30px; height: 30px; vertical-align: middle;"></a> 
+<a href="mailto:ezecarnebia1@gmail.com"> <img src="img/correo.webp" alt="Email Icon" style="width: 30px; height: 30px; vertical-align: middle;">
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+

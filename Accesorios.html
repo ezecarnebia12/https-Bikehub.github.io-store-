@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accesorios - BikeHub</title>
+<link rel="stylesheet" href="CSS/Style.css">
+    <link rel="icon" type="image/jpeg" href="img/logo.jpeg">
+
+</head>
+<body>
+<header>
+    <div class="header-inner">
+        <div class="logo">
+           <a href="index.html"> <img src="img/logo.jpeg" alt="BikeHub Logo"> </a>
+        </div>
+                <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="Catálogo.html">Catálogo</a></li>
+                <li><a href="Destacados.html">Destacados</a></li>
+                <li><a href="Accesorios.html">Accesorios</a></li>
+                <li><a href="Repuestos.html">Repuestos</a></li>
+                <li><a href="Contacto.html">Contacto</a></li>
+                <li><a href="Carrito.html" style="color: #e74c3c; font-weight: bold;">🛒 Carrito</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="pagina" style="background: linear-gradient(135deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.8) 100%), url('img/Fondo.jpeg') center/cover; background-attachment: fixed;">
+<h1>Accesorios</h1>
+<div class="grid-productos">
+    <div class="card">
+        <img src="img/cascos.jpeg" alt="Cascos de Ciclismo">
+        <h3>Seguridad - Cascos</h3>
+        <p>Protección certificada con tecnología avanzada para máxima seguridad.</p>
+        <p style="font-weight: bold; color: #e74c3c;">$89.99</p>
+        <a href="Seguridad.html" class="boton">Ver más</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('Cascos de Ciclismo', 89.99)">Agregar</a>
+    </div>
+    <div class="card">
+        <img src="img/gafas.jpeg" alt="Gafas de Ciclismo">
+        <h3>Seguridad - Gafas</h3>
+        <p>Gafas deportivas con protección UV para todos los terrenos.</p>
+        <p style="font-weight: bold; color: #e74c3c;">$65.00</p>
+        <a href="Seguridad.html" class="boton">Ver más</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('Gafas Deportivas', 65.00)">Agregar</a>
+    </div>
+    <div class="card">
+        <img src="img/ropa.jpeg" alt="Ropa de Ciclismo">
+        <h3>Indumentaria - Ropa</h3>
+        <p>Prendas cómodas y transpirables para cada tipo de ruta.</p>
+        <p style="font-weight: bold; color: #e74c3c;">$75.00</p>
+        <a href="Indumentaria.html" class="boton">Ver más</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('Ropa de Ciclismo', 75.00)">Agregar</a>
+    </div>
+    <div class="card">
+        <img src="img/guantes.jpeg" alt="Guantes de Ciclismo">
+        <h3>Indumentaria - Guantes</h3>
+        <p>Protección y comodidad para tus manos en cada pedalada.</p>
+        <p style="font-weight: bold; color: #e74c3c;">$45.00</p>
+        <a href="Indumentaria.html" class="boton">Ver más</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('Guantes de Ciclismo', 45.00)">Agregar</a>
+    </div>
+    <div class="card">
+        <img src="img/Calzado.jpeg" alt="Calzado de Ciclismo">
+        <h3>Indumentaria - Calzado</h3>
+        <p>Zapatillas especializadas con excelente agarre y comodidad.</p>
+        <p style="font-weight: bold; color: #e74c3c;">$120.00</p>
+        <a href="Indumentaria.html" class="boton">Ver más</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('Calzado Especializado', 120.00)">Agregar</a>
+    </div>
+    <div class="card">
+        <img src="img/Luces led.jpeg" alt="Luces LED">
+        <h3>Electrónica - Luces LED</h3>
+        <p>Iluminación potente para visibility nocturna óptima.</p>
+        <p style="font-weight: bold; color: #e74c3c;">$55.00</p>
+        <a href="Electronica.html" class="boton">Ver más</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('Luces LED', 55.00)">Agregar</a>
+    </div>
+    <div class="card">
+        <img src="img/Hidratacion.jpeg" alt="Sistema de Hidratación">
+        <h3>Electrónica - Hidratación</h3>
+        <p>Botellas y sistemas de hidratación para viajes largos.</p>
+        <p style="font-weight: bold; color: #e74c3c;">$35.00</p>
+        <a href="Electronica.html" class="boton">Ver más</a>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('Sistema Hidratación', 35.00)">Agregar</a>
+    </div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 BikeHub S.A.S</p>
+<p>Contáctanos por WhatsApp:</p>
+<p><strong>Opción 1:</strong> +598 98 741 079 | <strong>Opción 2:</strong> +598 98 959 925</p>
+<a href="https://wa.me/+59898741079"> <img src="img/whatsapp.jpg" alt="WhatsApp Icon" style="width: 30px; height: 30px; vertical-align: middle;"></a> 
+<a href="https://wa.me/+59898959925"> <img src="img/whatsapp.jpg" alt="WhatsApp Icon" style="width: 30px; height: 30px; vertical-align: middle;"></a> 
+<a href="mailto:ezecarnebia1@gmail.com"> <img src="img/correo.webp" alt="Email Icon" style="width: 30px; height: 30px; vertical-align: middle;">
+</footer>
+
+
+<script src="js/script.js"></script>
+</body>
+</html>
+

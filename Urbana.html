@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bicicletas Urbanas - BikeHub</title>
+<link rel="stylesheet" href="CSS/Style.css">
+    <link rel="icon" type="image/jpeg" href="img/logo.jpeg">
+
+</head>
+<body>
+<header>
+    <div class="header-inner">
+        <div class="logo">
+            <a href="index.html"> <img src="img/logo.jpeg" alt="BikeHub Logo"> </a>
+        </div>
+                <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="Catálogo.html">Catálogo</a></li>
+                <li><a href="Destacados.html">Destacados</a></li>
+                <li><a href="Accesorios.html">Accesorios</a></li>
+                <li><a href="Repuestos.html">Repuestos</a></li>
+                <li><a href="Contacto.html">Contacto</a></li>
+                <li><a href="Carrito.html" style="color: #e74c3c; font-weight: bold;">🛒 Carrito</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="pagina" style="background: linear-gradient(135deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.8) 100%), url('img/Fondo.jpeg') center/cover; background-attachment: fixed;">
+<h1>Bicicletas Urbanas</h1>
+<div class="grid-productos">
+    <div class="card">
+        <img src="img/Urbana city1.jpeg" alt="Urbana Classic" />
+        <h3>Urbana Classic</h3>
+        <p>Rodado 28 - Cuadro de aluminio - 21 velocidades.</p>
+        <p style="font-weight: bold; color: #e74c3c;">$350.00</p>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('Urbana Classic', 350)">Agregar al carrito</a>
+        <a href="Contacto.html" class="boton">Consulta</a>
+    </div>
+    <div class="card">
+        <img src="img/Plegable fold 20.jpeg" alt="City Pro" />
+        <h3>City Pro Plegable</h3>
+        <p>Frenos a disco y diseño cómodo - Plegable para fácil transporte.</p>
+        <p style="font-weight: bold; color: #e74c3c;">$400.00</p>
+        <a href="Carrito.html" class="boton" onclick="agregarAlCarrito('City Pro Plegable', 400)">Agregar al carrito</a>
+        <a href="Contacto.html" class="boton">Consulta</a>
+    </div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 BikeHub S.A.S</p>
+<p>Contáctanos por WhatsApp:</p>
+<p><strong>Opción 1:</strong> +598 98 741 079 | <strong>Opción 2:</strong> +598 98 959 925</p>
+<a href="https://wa.me/+59898741079"> <img src="img/whatsapp.jpg" alt="WhatsApp Icon" style="width: 30px; height: 30px; vertical-align: middle;"></a> 
+<a href="https://wa.me/+59898959925"> <img src="img/whatsapp.jpg" alt="WhatsApp Icon" style="width: 30px; height: 30px; vertical-align: middle;"></a> 
+<a href="mailto:ezecarnebia1@gmail.com"> <img src="img/correo.webp" alt="Email Icon" style="width: 30px; height: 30px; vertical-align: middle;">
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+
